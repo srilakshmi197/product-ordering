@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: ${APP_NAME:Product & Order Management System}
+  data:
+    mongodb:
+      uri: mongodb+srv://challasrilakshmi411_db_user:root@cluster0.qwnr4nb.mongodb.net/product_order_db?retryWrites=true&w=majority&appName=Cluster0
+
+server:
+  port: ${SERVER_PORT:8080}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.example.productordermanagement: INFO
+    org.springframework.data.mongodb.core.MongoTemplate: INFO
